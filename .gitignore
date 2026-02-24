@@ -1,0 +1,9 @@
+# Ignore the data folder (where MNIST is downloaded)
+data/
+
+# Ignore the scallop folder
+scallop/
+
+# Optional: Ignore Python cache files
+__pycache__/
+*.py[cod]
